@@ -1,0 +1,2260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog Puisi Irama Sedu - Koleksi puisi tentang keributan, tenang, dan cinta dengan desain yang indah dan menarik">
+    <meta name="keywords" content="blog puisi, puisi, keributan, tenang, cinta, sastra, literature, irama sedu">
+    <meta name="author" content="Irama Sedu">
+    <title>Irama Sedu - Blog Puisi</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        /* ===== ROOT VARIABLES ===== */
+        :root {
+            --primary-purple: #9b59b6;
+            --primary-blue: #3498db;
+            --love-pink: #e91e63;
+            --love-orange: #f39c12;
+            --chaos-yellow: #ffeaa7;
+            --chaos-red: #fab1a0;
+            --peace-green: #a8e6cf;
+            --peace-teal: #7fcdcd;
+            --text-dark: #2c3e50;
+            --text-light: #5a6c7d;
+            --text-muted: #95a5a6;
+            --bg-light: #faf8f5;
+            --white: #ffffff;
+        }
+
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Text', serif;
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-dark);
+            background: var(--bg-light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        /* ===== CUSTOM SCROLLBAR ===== */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(135deg, #8e44ad, #2980b9);
+        }
+
+        /* ===== NAVIGATION ===== */
+        .navbar {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+            position: relative;
+            animation: glow 2s ease-in-out infinite;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .navbar-brand i {
+            font-size: 1.8rem;
+            -webkit-text-fill-color: var(--primary-purple);
+        }
+
+        @keyframes glow {
+            0%, 100% { filter: brightness(1); }
+            50% { filter: brightness(1.2); }
+        }
+
+        .nav-link {
+            color: var(--text-light) !important;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin: 0 20px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-link i {
+            font-size: 1.1rem;
+        }
+
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(155, 89, 182, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .nav-link:hover::before {
+            left: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-purple) !important;
+            transform: translateY(-2px);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-purple), var(--primary-blue));
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero-section {
+            background: linear-gradient(135deg, #f5f3ff 0%, #e8f4f8 100%);
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            opacity: 0;
+            animation: typewriter 2s steps(40) 1s forwards, blink 0.5s step-end infinite alternate;
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 3px solid var(--primary-purple);
+            margin: 0 auto;
+            width: fit-content;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .hero-title i {
+            font-size: 3rem;
+            -webkit-text-fill-color: var(--primary-purple);
+            animation: iconFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes iconFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes typewriter {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink {
+            50% { border-color: transparent; }
+        }
+
+        .hero-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            color: var(--text-light);
+            font-weight: 300;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 3s forwards;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .hero-subtitle i {
+            color: var(--love-pink);
+            animation: heartBeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartBeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== FLOATING SHAPES ===== */
+        .floating-shape {
+            position: absolute;
+            opacity: 0.1;
+            animation: float 20s infinite ease-in-out;
+        }
+
+        .shape-1 {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(45deg, var(--primary-purple), var(--primary-blue));
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            top: 10%;
+            left: 5%;
+            animation-duration: 25s;
+        }
+
+        .shape-2 {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(45deg, var(--primary-blue), var(--primary-purple));
+            border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;
+            bottom: 10%;
+            right: 10%;
+            animation-duration: 30s;
+            animation-delay: -5s;
+        }
+
+        .shape-3 {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(45deg, var(--love-pink), var(--love-orange));
+            border-radius: 25% 75% 75% 25% / 25% 25% 75% 75%;
+            top: 50%;
+            right: 20%;
+            animation-duration: 35s;
+            animation-delay: -10s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+            33% {
+                transform: translate(30px, -30px) rotate(120deg);
+            }
+            66% {
+                transform: translate(-20px, 20px) rotate(240deg);
+            }
+        }
+
+        /* ===== PARTICLES ===== */
+        .particles-container {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: radial-gradient(circle, rgba(155, 89, 182, 0.8), transparent);
+            border-radius: 50%;
+            pointer-events: all;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .particle:hover {
+            transform: scale(3);
+            background: radial-gradient(circle, rgba(155, 89, 182, 1), transparent);
+        }
+
+        /* ===== CATEGORY TABS ===== */
+        .category-tabs {
+            background: var(--white);
+            padding: 40px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 76px;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .category-btn {
+            background: none;
+            border: 1px solid #e0e6ed;
+            padding: 12px 35px;
+            margin: 0 10px;
+            border-radius: 30px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            color: var(--text-light);
+            position: relative;
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .category-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s ease, height 0.6s ease;
+        }
+
+        .category-btn.love::before {
+            background: linear-gradient(135deg, var(--love-pink), var(--love-orange));
+        }
+
+        .category-btn.active::before,
+        .category-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .category-btn.active {
+            color: var(--white);
+            border-color: transparent;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(155, 89, 182, 0.3);
+        }
+
+        .category-btn.love.active {
+            box-shadow: 0 5px 20px rgba(233, 30, 99, 0.3);
+        }
+
+        .category-btn:hover:not(.active) {
+            border-color: var(--primary-purple);
+            color: var(--primary-purple);
+        }
+
+        .category-btn.love:hover:not(.active) {
+            border-color: var(--love-pink);
+            color: var(--love-pink);
+        }
+
+        .category-btn span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .category-btn i {
+            font-size: 1.1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ===== POETRY CARDS ===== */
+        .poetry-grid {
+            padding: 80px 0;
+        }
+
+        .poetry-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .poetry-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--primary-purple), var(--primary-blue));
+            transform: scaleY(0);
+            transition: transform 0.4s ease;
+        }
+
+        .poetry-card.love::before {
+            background: linear-gradient(180deg, var(--love-pink), var(--love-orange));
+        }
+
+        .poetry-card:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            border-color: transparent;
+        }
+
+        .poetry-card:hover::before {
+            transform: scaleY(1);
+        }
+
+        .poetry-card:hover .poetry-title {
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .poetry-card.love:hover .poetry-title {
+            background: linear-gradient(135deg, var(--love-pink), var(--love-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .poetry-category {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .category-chaos {
+            background: linear-gradient(135deg, var(--chaos-yellow), var(--chaos-red));
+            color: #d63031;
+            box-shadow: 0 4px 15px rgba(214, 48, 49, 0.2);
+        }
+
+        .category-peace {
+            background: linear-gradient(135deg, var(--peace-green), var(--peace-teal));
+            color: #00b894;
+            box-shadow: 0 4px 15px rgba(0, 184, 148, 0.2);
+        }
+
+        .category-love {
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            color: var(--love-pink);
+            box-shadow: 0 4px 15px rgba(233, 30, 99, 0.2);
+        }
+
+        .poetry-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .poetry-title i {
+            font-size: 1.5rem;
+            opacity: 0.7;
+        }
+
+        .poetry-excerpt {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            font-style: italic;
+            opacity: 0;
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .poetry-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .poetry-meta .date {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .read-more {
+            color: var(--primary-purple);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            position: relative;
+        }
+
+        .read-more::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-purple);
+            transition: width 0.3s ease;
+        }
+
+        .read-more:hover::after {
+            width: 100%;
+        }
+
+        .read-more:hover {
+            color: var(--primary-blue);
+            gap: 12px;
+        }
+
+        .read-more i {
+            transition: transform 0.3s ease;
+        }
+
+        .read-more:hover i {
+            transform: translateX(5px);
+        }
+
+        /* ===== MODAL ===== */
+        .poetry-modal .modal-dialog {
+            max-width: 900px;
+            margin: 40px auto;
+            animation: modalSlideIn 0.5s ease-out;
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .poetry-modal .modal-content {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .poetry-modal .modal-header {
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            color: var(--white);
+            border: none;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .poetry-modal .modal-header.love {
+            background: linear-gradient(135deg, var(--love-pink), var(--love-orange));
+        }
+
+        .poetry-modal .modal-header i {
+            font-size: 2rem;
+            animation: iconPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .poetry-modal .modal-header::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            font-size: 6rem;
+            opacity: 0.2;
+            font-family: 'Crimson Text', serif;
+            animation: floatQuote 3s ease-in-out infinite;
+        }
+
+        @keyframes floatQuote {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .poetry-modal .modal-body {
+            padding: 50px;
+            background: var(--bg-light);
+            position: relative;
+        }
+
+        .poetry-content {
+            font-size: 1.3rem;
+            line-height: 2.2;
+            color: var(--text-dark);
+            white-space: pre-line;
+            text-align: justify;
+            opacity: 0;
+            animation: textReveal 1s ease-out 0.5s forwards;
+        }
+
+        @keyframes textReveal {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .poetry-author {
+            text-align: right;
+            font-style: italic;
+            margin-top: 40px;
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            opacity: 0;
+            animation: textReveal 1s ease-out 0.8s forwards;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about-section {
+            padding: 100px 0;
+            background: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(155, 89, 182, 0.05) 0%, transparent 70%);
+            animation: rotate 60s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .about-content h2 i {
+            font-size: 2rem;
+            -webkit-text-fill-color: var(--primary-purple);
+        }
+
+        .about-content h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-purple), var(--primary-blue));
+            animation: expandLine 1s ease-out forwards;
+        }
+
+        @keyframes expandLine {
+            from { width: 0; }
+            to { width: 60px; }
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+            color: var(--text-light);
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .about-content p i {
+            color: var(--primary-purple);
+            margin-top: 5px;
+            font-size: 1.1rem;
+        }
+
+        .about-content p:nth-child(2) { animation-delay: 0.2s; }
+        .about-content p:nth-child(3) { animation-delay: 0.4s; }
+        .about-content p:nth-child(4) { animation-delay: 0.6s; }
+
+        .about-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: all 0.5s ease;
+            position: relative;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(155, 89, 182, 0.1), rgba(52, 152, 219, 0.1));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .about-image:hover::before {
+            opacity: 1;
+        }
+
+        .about-image:hover {
+            transform: perspective(1000px) rotateY(0deg);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-image img {
+            transition: transform 0.5s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.1);
+        }
+
+        /* ===== FEATURES SECTION ===== */
+        .features-section {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .feature-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-purple), var(--primary-blue), var(--love-pink));
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: iconFloat 3s ease-in-out infinite;
+        }
+
+        .feature-card:nth-child(2) .feature-icon {
+            background: linear-gradient(135deg, #00b894, #00cec9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .feature-card:nth-child(3) .feature-icon {
+            background: linear-gradient(135deg, var(--love-pink), var(--love-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .feature-description {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--text-dark);
+            color: #ecf0f1;
+            padding: 60px 0 40px;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-purple), var(--primary-blue), var(--love-pink), var(--love-orange));
+            background-size: 400% 100%;
+            animation: gradientShift 5s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .footer-content {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-content h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, var(--love-orange), #e74c3c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: colorShift 3s ease-in-out infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        @keyframes colorShift {
+            0%, 100% { filter: hue-rotate(0deg); }
+            50% { filter: hue-rotate(30deg); }
+        }
+
+        .footer-content h3 i {
+            font-size: 2rem;
+            -webkit-text-fill-color: var(--love-orange);
+        }
+
+        .social-links {
+            margin: 30px 0;
+        }
+
+        .social-links a {
+            color: #bdc3c7;
+            font-size: 1.5rem;
+            margin: 0 20px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            position: relative;
+        }
+
+        .social-links a::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover::before {
+            width: 50px;
+            height: 50px;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-5px) scale(1.2);
+        }
+
+        .social-links a:hover.fa-facebook { color: #3b5998; }
+        .social-links a:hover.fa-twitter { color: #1da1f2; }
+        .social-links a:hover.fa-instagram { color: #e4405f; }
+        .social-links a:hover.fa-youtube { color: #ff0000; }
+
+        .contact-info {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #bdc3c7;
+            font-size: 0.95rem;
+        }
+
+        .contact-item i {
+            color: var(--primary-blue);
+        }
+
+        /* ===== SCROLL TO TOP ===== */
+        .scroll-top {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            color: var(--white);
+            border: none;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(155, 89, 182, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .scroll-top.show {
+            opacity: 1;
+            visibility: visible;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 8px 30px rgba(155, 89, 182, 0.4);
+        }
+
+        /* ===== LOADER ===== */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loader-container {
+            text-align: center;
+        }
+
+        .loader-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            animation: pulse 1.5s ease-in-out infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .loader-text i {
+            font-size: 2.5rem;
+            -webkit-text-fill-color: var(--primary-purple);
+            animation: spin 2s linear infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .loader-dots {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-blue));
+            border-radius: 50%;
+            animation: dotPulse 1.4s ease-in-out infinite;
+        }
+
+        .dot:nth-child(1) { animation-delay: -0.32s; }
+        .dot:nth-child(2) { animation-delay: -0.16s; }
+
+        @keyframes dotPulse {
+            0%, 80%, 100% {
+                transform: scale(0.8);
+                opacity: 0.5;
+            }
+            40% {
+                transform: scale(1.2);
+                opacity: 1;
+            }
+        }
+
+        /* ===== MOUSE TRAIL ===== */
+        .mouse-trail {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle, rgba(155, 89, 182, 0.3), transparent);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9998;
+            transition: transform 0.1s ease;
+        }
+
+        /* ===== HEART ANIMATION ===== */
+        .heart-float {
+            position: absolute;
+            color: var(--love-pink);
+            font-size: 20px;
+            animation: heartFloat 3s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes heartFloat {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* ===== UTILITIES ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .icon-bounce {
+            animation: iconBounce 2s ease-in-out infinite;
+        }
+
+        @keyframes iconBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .icon-rotate {
+            animation: iconRotate 3s linear infinite;
+        }
+
+        @keyframes iconRotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .category-btn {
+                margin: 5px;
+                padding: 10px 25px;
+            }
+            
+            .poetry-title {
+                font-size: 1.5rem;
+            }
+            
+            .poetry-card {
+                padding: 30px 25px;
+            }
+            
+            .poetry-modal .modal-body {
+                padding: 30px 20px;
+            }
+            
+            .poetry-content {
+                font-size: 1.1rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== PAGE LOADER ===== -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-container">
+            <div class="loader-text">
+                <i class="fas fa-feather-alt"></i>
+                Irama Sedu
+            </div>
+            <div class="loader-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== MOUSE TRAIL ===== -->
+    <div class="mouse-trail" id="mouseTrail"></div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-feather-alt"></i>
+                Irama Sedu
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">
+                            <i class="fas fa-home"></i>
+                            Beranda
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#poetry">
+                            <i class="fas fa-book-open"></i>
+                            Puisi
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            <i class="fas fa-info-circle"></i>
+                            Tentang
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            <i class="fas fa-envelope"></i>
+                            Kontak
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero-section" id="home">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="particles-container" id="particlesContainer"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <i class="fas fa-feather-alt"></i>
+                    Blog Puisi
+                </h1>
+                <p class="hero-subtitle">
+                    <i class="fas fa-heart"></i>
+                    Keributan, Tenang, dan Cinta dalam Irama yang Sedu
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CATEGORY TABS ===== -->
+    <section class="category-tabs">
+        <div class="container text-center">
+            <button class="category-btn active" data-category="all">
+                <i class="fas fa-th"></i>
+                <span>Semua Puisi</span>
+            </button>
+            <button class="category-btn" data-category="chaos">
+                <i class="fas fa-bolt"></i>
+                <span>Keributan</span>
+            </button>
+            <button class="category-btn" data-category="peace">
+                <i class="fas fa-dove"></i>
+                <span>Tenang</span>
+            </button>
+            <button class="category-btn love" data-category="love">
+                <i class="fas fa-heart"></i>
+                <span>Cinta</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ===== POETRY GRID ===== -->
+    <section class="poetry-grid" id="poetry">
+        <div class="container">
+            <div class="row" id="poetryContainer">
+                <!-- Poetry Card 1 - Chaos -->
+                <div class="col-lg-6 fade-in" data-category="chaos">
+                    <div class="poetry-card" onclick="openPoetry('puisi1')">
+                        <span class="poetry-category category-chaos">
+                            <i class="fas fa-bolt"></i>
+                            Keributan
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-city"></i>
+                            Gelombang Kehidupan
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Di tengah hiruk pikuk kota metropolitan<br>
+                            Aku terdiam, menatap langit yang kelabu<br>
+                            Suara klakson, deru mesin, dan keramaian<br>
+                            Menjadi simfoni kehidupan yang tak henti...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                15 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poetry Card 2 - Peace -->
+                <div class="col-lg-6 fade-in" data-category="peace">
+                    <div class="poetry-card" onclick="openPoetry('puisi2')">
+                        <span class="poetry-category category-peace">
+                            <i class="fas fa-dove"></i>
+                            Tenang
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-umbrella-beach"></i>
+                            Senja di Pantai
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Angin sepoi-sepoi membelai rambutku<br>
+                            Ombak datang sambil berbisik lembut<br>
+                            Di ujung langit, matahari terbenam perlahan<br>
+                            Meninggalkan jejak keemasan yang memukau...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                10 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poetry Card 3 - Chaos -->
+                <div class="col-lg-6 fade-in" data-category="chaos">
+                    <div class="poetry-card" onclick="openPoetry('puisi3')">
+                        <span class="poetry-category category-chaos">
+                            <i class="fas fa-bolt"></i>
+                            Keributan
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-store"></i>
+                            Pasar Malam
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Lampu-lampu berkedip seperti bintang jatuh<br>
+                            Suara penawar dan pembeli bercampur menjadi satu<br>
+                            Aroma makanan menggoda selera<br>
+                            Keramaian yang tak pernah tidur...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                5 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poetry Card 4 - Peace -->
+                <div class="col-lg-6 fade-in" data-category="peace">
+                    <div class="poetry-card" onclick="openPoetry('puisi4')">
+                        <span class="poetry-category category-peace">
+                            <i class="fas fa-dove"></i>
+                            Tenang
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-tree"></i>
+                            Hutan di Pagi Hari
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Kabut pagi menyelimuti dedaunan<br>
+                            Burung-burung bernyanyi riang<br>
+                            Udara segar memenuhi paru-paru<br>
+                            Ketenangan yang hanya bisa ditemukan di alam...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                1 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poetry Card 5 - Love -->
+                <div class="col-lg-6 fade-in" data-category="love">
+                    <div class="poetry-card love" onclick="openPoetry('puisi5')">
+                        <span class="poetry-category category-love">
+                            <i class="fas fa-heart"></i>
+                            Cinta
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-heart"></i>
+                            Cinta Pertama
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Senyummu yang pertama kali membuatku terpukau<br>
+                            Mata indahmu seperti bintang di langit malam<br>
+                            Setiap kata yang terucap dari bibir manismu<br>
+                            Menjadi melodi indah di dalam hatiku...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                20 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poetry Card 6 - Love -->
+                <div class="col-lg-6 fade-in" data-category="love">
+                    <div class="poetry-card love" onclick="openPoetry('puisi6')">
+                        <span class="poetry-category category-love">
+                            <i class="fas fa-heart"></i>
+                            Cinta
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-ring"></i>
+                            Janji Setia
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Di bawah pohon kenangan yang berdaun rindang<br>
+                            Kau ucapkan janji setia untuk selamanya<br>
+                            Aku genggam erat tanganmu yang hangat<br>
+                            Berharap waktu akan berhenti di detik ini...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                18 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poetry Card 7 - Love -->
+                <div class="col-lg-6 fade-in" data-category="love">
+                    <div class="poetry-card love" onclick="openPoetry('puisi7')">
+                        <span class="poetry-category category-love">
+                            <i class="fas fa-heart"></i>
+                            Cinta
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-moon"></i>
+                            Rindu yang Mendalam
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Malam ini aku terbangun dari tidurku<br>
+                            Memandang langit melalui jendela kamar<br>
+                            Bulan sabit tersenyum padaku<br>
+                            Seolah mengerti rindu yang kurasakan...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                15 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poetry Card 8 - Love -->
+                <div class="col-lg-6 fade-in" data-category="love">
+                    <div class="poetry-card love" onclick="openPoetry('puisi8')">
+                        <span class="poetry-category category-love">
+                            <i class="fas fa-heart"></i>
+                            Cinta
+                        </span>
+                        <h3 class="poetry-title">
+                            <i class="fas fa-smile"></i>
+                            Bahagia Bersamamu
+                        </h3>
+                        <p class="poetry-excerpt">
+                            Setiap pagi saat membuka mata<br>
+                            Kau adalah yang pertama terpikir olehku<br>
+                            Senyummu menjadi sumber energiku<br>
+                            Untuk menjalani hari dengan penuh semangat...
+                        </p>
+                        <div class="poetry-meta">
+                            <span class="date">
+                                <i class="far fa-calendar"></i>
+                                12 November 2023
+                            </span>
+                            <a href="#" class="read-more">
+                                Baca selengkapnya
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES SECTION ===== -->
+    <section class="features-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-feather-alt"></i>
+                        </div>
+                        <h3 class="feature-title">Puisi Berkualitas</h3>
+                        <p class="feature-description">
+                            Koleksi puisi pilihan dengan kualitas terbaik, menggugah perasaan dan menyentuh hati.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="feature-title">Desain Menarik</h3>
+                        <p class="feature-description">
+                            Tampilan visual yang indah dan nyaman untuk pengalaman membaca yang menyenangkan.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="feature-title">Komunitas Pecinta Puisi</h3>
+                        <p class="feature-description">
+                            Bergabung dengan komunitas pecinta puisi dan berbagi karya Anda dengan yang lain.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2>
+                            <i class="fas fa-feather-alt"></i>
+                            Tentang Irama Sedu
+                        </h2>
+                        <p>
+                            <i class="fas fa-check-circle"></i>
+                            Blog Puisi "Keributan, Tenang, dan Cinta" adalah wadah untuk mengekspresikan perasaan 
+                            dan pengalaman hidup melalui kata-kata yang indah dan puitis.
+                        </p>
+                        <p>
+                            <i class="fas fa-check-circle"></i>
+                            Di sini, kita menjelajahi berbagai sisi kehidupan: keributan yang energik, 
+                            ketenangan yang menyejukkan, dan cinta yang memukau. Setiap puisi adalah 
+                            cerminan dari perjalanan jiwa dalam menghadapi dinamika kehidupan.
+                        </p>
+                        <p>
+                            <i class="fas fa-check-circle"></i>
+                            Mari kita bersama-sama menemukan makna di balik setiap kata dan merasakan 
+                            keindahan yang tersembunyi dalam kesederhanaan.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="https://picsum.photos/seed/poetryblog/600/400" alt="About" class="img-fluid w-100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <h3>
+                    <i class="fas fa-feather-alt"></i>
+                    Irama Sedu
+                </h3>
+                <p>Blog Puisi Keributan, Tenang, dan Cinta</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" title="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@iramasedu.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+62 812-3456-7890</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Jakarta, Indonesia</span>
+                    </div>
+                </div>
+                <p class="mt-4 mb-0">&copy; 2023 Irama Sedu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCROLL TO TOP ===== -->
+    <button class="scroll-top" id="scrollTop" title="Kembali ke Atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== POETRY MODAL ===== -->
+    <div class="modal fade poetry-modal" id="poetryModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header" id="modalHeader">
+                    <i class="fas fa-feather-alt"></i>
+                    <h5 class="modal-title" id="modalTitle">Judul Puisi</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="poetry-content" id="modalContent">
+                        Isi puisi akan ditampilkan di sini...
+                    </div>
+                    <div class="poetry-author" id="modalAuthor">
+                        <i class="fas fa-user"></i>
+                        - Penulis
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // ===== POETRY DATA =====
+        const poetryData = {
+            puisi1: {
+                title: "Gelombang Kehidupan",
+                category: "Keributan",
+                content: `Di tengah hiruk pikuk kota metropolitan
+Aku terdiam, menatap langit yang kelabu
+Suara klakson, deru mesin, dan keramaian
+Menjadi simfoni kehidupan yang tak henti
+
+Setiap orang berlari mengejar waktu
+Terburu-buru tanpa tahu tujuan
+Aku termenung, bertanya pada diri sendiri
+Apakah ini yang dinamakan hidup?
+
+Keributan di pasar, keributan di jalan
+Keributan di hati, keributan di pikiran
+Semua bercampur menjadi satu
+Menjadi gelombang yang menghantam jiwa
+
+Tapi di tengah kegaduhan ini
+Aku menemukan keindahan tersendiri
+Keributan yang mencerminkan kehidupan
+Yang penuh warna dan dinamika
+
+Mungkin inilah realita
+Bahwa hidup tidak selalu tenang
+Tapi penuh dengan keributan
+Yang membuat kita lebih menghargai ketenangan`,
+                author: "- Anonim"
+            },
+            puisi2: {
+                title: "Senja di Pantai",
+                category: "Tenang",
+                content: `Angin sepoi-sepoi membelai rambutku
+Ombak datang sambil berbisik lembut
+Di ujung langit, matahari terbenam perlahan
+Meninggalkan jejak keemasan yang memukau
+
+Pasir putih terasa hangat di telapak kaki
+Burung camar terbang melintasi horizon
+Aku duduk sendiri, menikmati ketenangan
+Yang hanya bisa ditemukan di tepi pantai
+
+Waktu seolah berhenti sejenak
+Semua beban dan kekhawatiran menguap
+Tersisa hanya kedamaian yang mendalam
+Dan keindahan ciptaan yang tak terhingga
+
+Senja mengajarkan tentang kesederhanaan
+Bahwa kebahagiaan sejati terletak pada
+Kemampuan kita untuk menikmati momen
+Dan bersyukur atas apa yang ada
+
+Di sini, di tepi pantai saat senja tiba
+Aku menemukan arti ketenangan sejati
+Yang tidak bisa diukur dengan materi
+Tapi dirasakan dengan jiwa yang tenang`,
+                author: "- Penyair Laut"
+            },
+            puisi3: {
+                title: "Pasar Malam",
+                category: "Keributan",
+                content: `Lampu-lampu berkedip seperti bintang jatuh
+Suara penawar dan pembeli bercampur menjadi satu
+Aroma makanan menggoda selera
+Keramaian yang tak pernah tidur
+
+Setiap sudut dipenuhi dengan kehidupan
+Anak-anak tertawa riang bermain
+Orang dewasa sibuk mencari barang
+Semua berbaur dalam harmoni keributan
+
+Pedagang dengan suara lantangnya
+Menawarkan dagangan dengan penuh semangat
+Pembeli dengan tawar-menawar khasnya
+Menciptakan irama yang unik
+
+Pasar malam adalah teater kehidupan
+Di mana setiap orang menjadi aktor
+Menampilkan peran masing-masing
+Dalam panggung yang penuh warna
+
+Meskipun ramai dan terkadang kacau
+Di sinilah esensi kebersamaan terasa
+Keributan yang menyatukan berbagai kalangan
+Dalam satu tujuan yang sama`,
+                author: "- Pengamat Jalanan"
+            },
+            puisi4: {
+                title: "Hutan di Pagi Hari",
+                category: "Tenang",
+                content: `Kabut pagi menyelimuti dedaunan
+Burung-burung bernyanyi riang
+Udara segar memenuhi paru-paru
+Ketenangan yang hanya bisa ditemukan di alam
+
+Aku berjalan pelan di antara pohon-pohon
+Merasakan getaran kehidupan di sekitarku
+Daun-daun basah oleh embun pagi
+Seperti permata yang berkilauan
+
+Suara jangkrik dan serangga lainnya
+Menjadi musik pengantar tidur alam
+Semua bergerak dengan harmoni sempurna
+Menciptakan simfoni ketenangan
+
+Di sini, jauh dari keramaian kota
+Aku menemukan diri yang sejati
+Bebas dari tekanan dan ekspektasi
+Hanya aku dan alam yang berbicara
+
+Hutan di pagi hari mengajarkan
+Bahwa ketenangan sejati ada di dalam
+Ketika kita mampu menyatu dengan alam
+Dan mendengarkan bisikan hati yang paling dalam`,
+                author: "- Pencinta Alam"
+            },
+            puisi5: {
+                title: "Cinta Pertama",
+                category: "Cinta",
+                content: `Senyummu yang pertama kali membuatku terpukau
+Mata indahmu seperti bintang di langit malam
+Setiap kata yang terucap dari bibir manismu
+Menjadi melodi indah di dalam hatiku
+
+Waktu berhenti saat pertama kali kita bertemu
+Dunia seolah hanya berputar untuk kita berdua
+Tanganmu yang lembut menyentuh tanganku
+Mengirimkan listrik cinta yang tak terlukiskan
+
+Setiap detik bersamamu terasa seperti surga
+Tawamu menjadi obat untuk semua lukaku
+Pelukanmu menjadi tempat perlindunganku
+Dari segala badai yang mengancam
+
+Cinta pertama takkan pernah terlupakan
+Seperti tato yang terukir di dalam jiwa
+Kau adalah bab terindah dalam cerita hidupku
+Yang akan kubaca sampai akhir waktu nanti`,
+                author: "- Romantis"
+            },
+            puisi6: {
+                title: "Janji Setia",
+                category: "Cinta",
+                content: `Di bawah pohon kenangan yang berdaun rindang
+Kau ucapkan janji setia untuk selamanya
+Aku genggam erat tanganmu yang hangat
+Berharap waktu akan berhenti di detik ini
+
+Janji itu bukan sekadar kata-kata kosong
+Tapi komitmen yang kau tanam di hatiku
+Seperti akar yang menjalar dalam-dalam
+Menguatkan cinta kita melewati segala ujian
+
+Aku percaya pada setiap kata yang terucap
+Percaya pada cinta yang kita bangun bersama
+Meskipun badai mencoba menghancurkan
+Kita akan tetap berpegangan erat
+
+Janji setia adalah kompas dalam perjalanan
+Menuntun kita melalui jalan yang berliku
+Denganmu di sampingku, aku takkan pernah tersesat
+Karena cinta kita adalah tujuan sejati`,
+                author: "- Setia Hati"
+            },
+            puisi7: {
+                title: "Rindu yang Mendalam",
+                category: "Cinta",
+                content: `Malam ini aku terbangun dari tidurku
+Memandang langit melalui jendela kamar
+Bulan sabit tersenyum padaku
+Seolah mengerti rindu yang kurasakan
+
+Setiap sudut ruangan ini mengingatkanku padamu
+Aroma parfummu masih tersisa di bantal
+Suara tawamu masih terngiang di telingaku
+Seperti lagu yang tak pernah berhenti berkumandang
+
+Rindu ini seperti lautan tanpa tepi
+Menggelora di dalam dada yang kosong
+Mengingatkanmu di setiap detik nafasku
+Membuatku semakin ingin segera bertemu
+
+Tapi rindu ini juga yang membuatku kuat
+Karena aku tahu di ujung rindu ada kau
+Menungguku dengan senyum terindahmu
+Dan semua rindu ini akan terbayar sudah`,
+                author: "- Penanti"
+            },
+            puisi8: {
+                title: "Bahagia Bersamamu",
+                category: "Cinta",
+                content: `Setiap pagi saat membuka mata
+Kau adalah yang pertama terpikir olehku
+Senyummu menjadi sumber energiku
+Untuk menjalani hari dengan penuh semangat
+
+Bahagia bukan tentang memiliki segalanya
+Tapi tentang bersyukur atas yang dimiliki
+Dan bagiku, memiliki dirimu adalah segalanya
+Surga yang kujalani di bumi ini
+
+Ketika dunia terasa berat dan melelahkan
+Pelukanmu menjadi tempat perlindunganku
+Ketika semua orang pergi meninggalkanku
+Kaulah yang tetap setia menemaniku
+
+Bahagia sederhana bersamamu
+Adalah anugerah terindah dari Tuhan
+Aku akan menjaga cinta ini selamanya
+Karena bersamamu adalah tempatku pulang`,
+                author: "- Bahagia"
+            }
+        };
+
+        // ===== INITIALIZATION =====
+        document.addEventListener('DOMContentLoaded', function() {
+            // Hide page loader
+            setTimeout(() => {
+                document.getElementById('pageLoader').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('pageLoader').style.display = 'none';
+                }, 500);
+            }, 2000);
+
+            // Initialize mouse trail
+            initMouseTrail();
+
+            // Initialize particles
+            createParticles();
+
+            // Initialize category filters
+            initCategoryFilters();
+
+            // Initialize scroll to top
+            initScrollToTop();
+
+            // Initialize smooth scroll
+            initSmoothScroll();
+
+            // Initialize navbar scroll effect
+            initNavbarScroll();
+
+            // Initialize intersection observer
+            initIntersectionObserver();
+
+            // Initialize click effects
+            initClickEffects();
+
+            // Initialize parallax effect
+            initParallaxEffect();
+
+            // Initialize icon animations
+            initIconAnimations();
+
+            // Initialize tooltips
+            initTooltips();
+        });
+
+        // ===== MOUSE TRAIL =====
+        function initMouseTrail() {
+            const mouseTrail = document.getElementById('mouseTrail');
+            let mouseX = 0, mouseY = 0;
+            let trailX = 0, trailY = 0;
+
+            document.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+            });
+
+            function animateTrail() {
+                trailX += (mouseX - trailX) * 0.1;
+                trailY += (mouseY - trailY) * 0.1;
+                
+                mouseTrail.style.left = trailX - 10 + 'px';
+                mouseTrail.style.top = trailY - 10 + 'px';
+                
+                requestAnimationFrame(animateTrail);
+            }
+            animateTrail();
+        }
+
+        // ===== PARTICLES =====
+        function createParticles() {
+            const container = document.getElementById('particlesContainer');
+            const particleCount = 30;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 20 + 's';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                
+                particle.addEventListener('click', function() {
+                    this.style.transform = 'scale(5)';
+                    this.style.opacity = '0';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                        this.style.opacity = '1';
+                    }, 300);
+                });
+                
+                container.appendChild(particle);
+            }
+        }
+
+        // ===== FLOATING HEARTS =====
+        function createFloatingHeart(x, y) {
+            const heart = document.createElement('div');
+            heart.className = 'heart-float';
+            heart.innerHTML = '❤️';
+            heart.style.left = x + 'px';
+            heart.style.top = y + 'px';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 3000);
+        }
+
+        // ===== CATEGORY FILTERS =====
+        function initCategoryFilters() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const poetryCards = document.querySelectorAll('.col-lg-6');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    // Filter poetry cards
+                    const category = btn.dataset.category;
+                    poetryCards.forEach((card, index) => {
+                        if (category === 'all' || card.dataset.category === category) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.classList.add('visible');
+                            }, index * 100);
+                        } else {
+                            card.classList.remove('visible');
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+
+                    // Create hearts for love category
+                    if (category === 'love') {
+                        for (let i = 0; i < 5; i++) {
+                            setTimeout(() => {
+                                createFloatingHeart(
+                                    Math.random() * window.innerWidth,
+                                    window.innerHeight - 100
+                                );
+                            }, i * 200);
+                        }
+                    }
+                });
+            });
+        }
+
+        // ===== POETRY MODAL =====
+        function openPoetry(poetryId) {
+            const poetry = poetryData[poetryId];
+            if (poetry) {
+                document.getElementById('modalTitle').textContent = poetry.title;
+                document.getElementById('modalContent').textContent = poetry.content;
+                document.getElementById('modalAuthor').textContent = poetry.author;
+                
+                // Update modal header based on category
+                const modalHeader = document.getElementById('modalHeader');
+                if (poetry.category === 'Cinta') {
+                    modalHeader.className = 'modal-header love';
+                } else {
+                    modalHeader.className = 'modal-header';
+                }
+                
+                const modal = new bootstrap.Modal(document.getElementById('poetryModal'));
+                modal.show();
+            }
+        }
+
+        // ===== SCROLL TO TOP =====
+        function initScrollToTop() {
+            const scrollTopBtn = document.getElementById('scrollTop');
+            
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    scrollTopBtn.classList.add('show');
+                } else {
+                    scrollTopBtn.classList.remove('show');
+                }
+            });
+
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // ===== SMOOTH SCROLL =====
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        }
+
+        // ===== NAVBAR SCROLL =====
+        function initNavbarScroll() {
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('.navbar');
+                if (window.scrollY > 50) {
+                    navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.08)';
+                } else {
+                    navbar.style.boxShadow = 'none';
+                }
+            });
+        }
+
+        // ===== INTERSECTION OBSERVER =====
+        function initIntersectionObserver() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all fade-in elements
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // ===== CLICK EFFECTS =====
+        function initClickEffects() {
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('category-btn') || e.target.closest('.poetry-card')) {
+                    const ripple = document.createElement('div');
+                    ripple.style.position = 'absolute';
+                    ripple.style.borderRadius = '50%';
+                    ripple.style.background = 'rgba(155, 89, 182, 0.3)';
+                    ripple.style.width = '20px';
+                    ripple.style.height = '20px';
+                    ripple.style.left = e.clientX - 10 + 'px';
+                    ripple.style.top = e.clientY - 10 + 'px';
+                    ripple.style.pointerEvents = 'none';
+                    ripple.style.animation = 'ripple 0.6s ease-out';
+                    document.body.appendChild(ripple);
+                    
+                    setTimeout(() => {
+                        ripple.remove();
+                    }, 600);
+                }
+            });
+
+            // Add ripple animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes ripple {
+                    to {
+                        transform: scale(4);
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+
+        // ===== PARALLAX EFFECT =====
+        function initParallaxEffect() {
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                const heroSection = document.querySelector('.hero-section');
+                const shapes = document.querySelectorAll('.floating-shape');
+                
+                if (heroSection) {
+                    heroSection.style.transform = `translateY(${scrolled * 0.5}px)`;
+                }
+                
+                shapes.forEach((shape, index) => {
+                    const speed = (index + 1) * 0.2;
+                    shape.style.transform = `translateY(${scrolled * speed}px) rotate(${scrolled * 0.1}deg)`;
+                });
+            });
+        }
+
+        // ===== ICON ANIMATIONS =====
+        function initIconAnimations() {
+            document.querySelectorAll('.feature-icon').forEach(icon => {
+                icon.addEventListener('mouseenter', function() {
+                    this.classList.add('icon-bounce');
+                });
+                icon.addEventListener('mouseleave', function() {
+                    this.classList.remove('icon-bounce');
+                });
+            });
+        }
+
+        // ===== TOOLTIPS =====
+        function initTooltips() {
+            document.querySelectorAll('.social-links a').forEach(link => {
+                link.setAttribute('data-bs-toggle', 'tooltip');
+                link.setAttribute('data-bs-placement', 'top');
+                new bootstrap.Tooltip(link);
+            });
+        }
+    </script>
+</body>
+</html>
